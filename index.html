@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cubo Mágico 3D — Demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <div id="scene" class="scene" tabindex="0">
+      <!-- faces -->
+      <div id="U" class="cube-face face-U face-frame"></div>
+      <div id="L" class="cube-face face-L face-frame"></div>
+      <div id="F" class="cube-face face-F face-frame"></div>
+      <div id="R" class="cube-face face-R face-frame"></div>
+      <div id="B" class="cube-face face-B face-frame"></div>
+      <div id="D" class="cube-face face-D face-frame"></div>
+    </div>
+
+    <div class="controls">
+      <button id="scramble">Embaralhar</button>
+      <button id="reset">Resetar</button>
+      <button id="help">Como usar</button>
+    </div>
+    <div class="hint">Arraste o cubo (mouse/touch) para rotacionar em X e Y simultaneamente. Clique em um quadrado para girar a face (apenas giro visual da face nesta demo).</div>
+  </div>
+   
+</body>
+</html>

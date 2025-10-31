@@ -1,0 +1,30 @@
+:root{--size:220px;--sticker:60px;--gap:2px}
+    html,body{height:100%;margin:0;display:flex;align-items:center;justify-content:center;background:#111;color:#eee;font-family:Inter,system-ui,Segoe UI,Roboto}
+    .wrap{width:720px;max-width:95%;perspective:1400px}
+    .scene{width:var(--size);height:var(--size);margin:0 auto;position:relative;transform-style:preserve-3d;transition:transform .25s linear}
+
+    .cube-face{position:absolute;inset:0;transform-style:preserve-3d;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:var(--gap);padding:var(--gap);box-sizing:border-box}
+
+    .sticker{width:calc((var(--size) - 8*var(--gap))/3);height:calc((var(--size) - 8*var(--gap))/3);display:flex;align-items:center;justify-content:center;border-radius:6px;box-shadow:0 2px 0 rgba(0,0,0,.15) inset;cursor:pointer;user-select:none}
+
+    /* position faces in 3D */
+    .face-U{transform:rotateX(90deg) translateZ(calc(var(--size)/2));}
+    .face-D{transform:rotateX(-90deg) translateZ(calc(var(--size)/2));}
+    .face-F{transform:translateZ(calc(var(--size)/2));}
+    .face-B{transform:rotateY(180deg) translateZ(calc(var(--size)/2));}
+    .face-L{transform:rotateY(-90deg) translateZ(calc(var(--size)/2));}
+    .face-R{transform:rotateY(90deg) translateZ(calc(var(--size)/2));}
+
+    .controls{display:flex;gap:8px;justify-content:center;margin-top:18px}
+    button{background:#222;border:1px solid #333;padding:8px 12px;border-radius:8px;color:#eee;cursor:pointer}
+    button:hover{filter:brightness(1.2)}
+    .hint{opacity:.7;font-size:13px;text-align:center;margin-top:10px}
+
+    /* subtle face borders so we can see each face region */
+    .face-frame{position:absolute;inset:0;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.6) inset}
+
+    /* small responsive scaling */
+    @media (max-width:640px){:root{--size:200px}}
+
+
+    
